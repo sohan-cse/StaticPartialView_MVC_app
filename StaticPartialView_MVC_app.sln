@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StaticPartialView_MVC_app", "StaticPartialView_MVC_app\StaticPartialView_MVC_app.csproj", "{16257B1C-F0E6-4DED-8CF8-35F592259A41}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{16257B1C-F0E6-4DED-8CF8-35F592259A41}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16257B1C-F0E6-4DED-8CF8-35F592259A41}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16257B1C-F0E6-4DED-8CF8-35F592259A41}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16257B1C-F0E6-4DED-8CF8-35F592259A41}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7AA28646-BCF7-4FD3-B4FD-46D65F0C31AB}
+	EndGlobalSection
+EndGlobal
